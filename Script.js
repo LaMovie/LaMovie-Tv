@@ -52,8 +52,8 @@ lis.style.borderBottom = '.1px solid #4f3';
  })
  
      setTimeout(() => {
-          F.src = 'https://la-movie-tv-copy-6bcea7e4.base44.app';
-   }, 1500);
+          F.src = 'https://cine-loop-247-copy-7efb5cf0.base44.app';
+   }, 2000);
  
  
  
