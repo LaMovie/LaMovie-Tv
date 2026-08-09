@@ -36,7 +36,7 @@ lis.style.borderBottom = '.1px solid #4f3';
              } else if (lis.textContent.includes('BASS NATION')) {
     F.style.transform = "translate(0vh, -3vh)";
     F.style.height = "62vh";
-    F.style.marginBottom = '-6vh';
+    F.style.marginBottom = '-3vh';
     document.body.style.background = '#08020f';   
              } else {
        F.style.width = "100%";
