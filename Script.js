@@ -51,9 +51,18 @@ lis.style.borderBottom = '.1px solid #4f3';
     }
  })
  
-     setTimeout(() => {
-          F.src = 'https://cine-loop-247-copy-7efb5cf0.base44.app';
-   }, 2000);
+   
+     window.onload = () => {
+    var ENLACES = document.querySelectorAll('#Lista li a');   
+    
+    var OBJ = Array.from(ENLACES).find(a => a.textContent.includes('FUTURAMA'));
+    
+         if (OBJ) {
+       setTimeout(() => {
+           OBJ.click();
+       }, 2000) 
+    }          
+}
  
  
  
