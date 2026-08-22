@@ -64,6 +64,17 @@ lis.style.borderBottom = '.1px solid #4f3';
     }          
 }
  
+        B.onclick = () => {
+      Chat.style.display = Chat.style.display === "block" ? "none" : "block";
+      
+    if (Chat.style.display === "none") {
+         B.style.color = 'blue';
+      } else {
+         B.style.color = '#4f3';
+      }
+   };
+ 
+ 
  
  
  
