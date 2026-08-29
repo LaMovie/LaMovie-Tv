@@ -13,6 +13,8 @@ var CH = [
 
     var LIST = document.querySelectorAll('#Lista li');
     
+    var isMobile = /Mobi|Android|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+    
  LIST.forEach(lis => {
    lis.onclick = (e) => {    
      e.preventDefault();  
@@ -45,14 +47,19 @@ lis.style.borderBottom = '.1px solid #4f3';
        F.style.transform = "none";
      document.body.style.background = '#08020f';
    }
-           F.src = Enlace;
- var Titulo = Titulo.replace('🧋', '');
+       if (!isMobile) {
+  window.location.href = Enlace;       
+     } else {
+        F.src = Enlace;
+  var Titulo = Titulo.replace('🧋', '');
         H.textContent = Titulo;
+      } 
     }
  })
  
    
-     window.onload = () => {
+   if (isMobile) {
+         window.onload = () => {
     var ENLACES = document.querySelectorAll('#Lista li a');   
     
     var OBJ = Array.from(ENLACES).find(a => a.textContent.includes('FUTURAMA'));
@@ -62,8 +69,13 @@ lis.style.borderBottom = '.1px solid #4f3';
            OBJ.click();
        }, 2000) 
     }          
-}
+  }
+          } else {
+      F.src = 'https://la-movie-tv-copy-6bcea7e4.base44.app';
+    H.textContent = 'La Movie Tv';
+      }
  
+
         B.onclick = () => {
       Chat.style.display = Chat.style.display === "block" ? "none" : "block";
       
