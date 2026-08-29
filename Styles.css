@@ -1,29 +1,85 @@
 body {    
-    background: #08020f;    
+    width: 100%;
+    max-width: 600px; /* Centra y limita el ancho en PC */
+    margin: 0 auto;
+    background: #08020f;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden; /* Evita que el navegador genere barras de scroll al mover el iframe */
+}
+
+/* Convertimos la etiqueta center en un contenedor flexible para alinear todo */
+center {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative; /* Necesario para anclar el chat encima de todo */
 }
 #F {
     width: 100%;
+    max-width: 600px;
     height: 59vh;
-    scroll: none;
-    border: .1px solid #08020f;
-    margin-top: -2vh;
+    border: none; /* Sin borde para que el recorte sea invisible */
+    border-radius: 0 0 20px 20px; /* Curvo abajo, pegado al ras arriba */
+    background: url(https://da.gd/Z4fBU7) center/50vh 60vh no-repeat;
+    /* Transición para que tus ajustes de JavaScript se animen fluidamente */
+    transition: transform 0.4s ease, height 0.4s ease, margin 0.4s ease; 
+}
+#Chat {    
+    width: 95%;
+    max-width: 550px;
+    height: 62vh;
+    z-index: 9999;
+    display: none;
+    position: absolute; 
+    top: 14vh; /* Lo bajamos más desde arriba para que se alinee mejor con el contenido */
+    left: 50%;
+    transform: translateX(-50%);
     border-radius: 20px;
-    background: url(https://da.gd/Z4fBU7);
-    background-size: 50vh 60vh; 
-    background-repeat: no-repeat;
-    background-position: center;
+    border: 2px solid #4f9;
+    background: #000;
+    box-shadow: 0 0 30px #000;
+}
+botton {
+    width: auto; /* Se ajusta al texto automáticamente */
+    padding: 10px 20px;
+    color: blue;
+    cursor: pointer;
+    margin-top: 10px;
+    font-family: 'Luckiest Guy', cursive;
+    -webkit-text-stroke: .1px #003;
+    text-shadow: 0px .1px 0 #001;
+    background: rgba(0,0,0,0.5);
+    border-radius: 10px;
+    border: 1px solid blue;
+    z-index: 10;
+    transition: 0.2s;
+}
+botton:hover {      
+    scale: 1.1;
+    color: #4f3;
+    border-color: #4f3;
 }
 #Lista {
+    width: 95%;
     gap: 15px;
-    height: 15vh;
+    height: 18vh;
     padding: 10px;  
     display: grid;
-    overflow: auto;
+    overflow-y: auto;
+    overflow-x: hidden;
     list-style: none;     
     grid-template-columns: repeat(3, 1fr);
     font-family: 'Luckiest Guy', cursive;
     -webkit-text-stroke: .1px #003;
     text-shadow: 0px .1px 0 #001;
+    box-sizing: border-box;
+    margin-top: 5px;
+    z-index: 10;
 }
 #Lista li {
     position: relative;
@@ -98,29 +154,6 @@ body {
     font-family: 'Luckiest Guy', cursive;
     -webkit-text-stroke: .1px #003;
     text-shadow: 0px .1px 0 #001;
-}
-botton {
-    width: 15vh;
-    color: blue;
-    opacity: .5;
-    top: 8vh;
-    position: relative;
-    font-family: 'Luckiest Guy', cursive;
-    -webkit-text-stroke: .1px #003;
-    text-shadow: 0px .1px 0 #001;
-  &:hover {      
-      scale: 1.1;
-  }
-}
-#Chat {    
-    width: 95%;
-    height: 55vh;
-    z-index: 9999;
-    margin: -55vh 0vh;
-    display: none;
-    position: fixed;
-    border-radius: 20px;
-    border: 1px solid #4f9;
 }
 
 
