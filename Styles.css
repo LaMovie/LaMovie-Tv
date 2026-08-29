@@ -24,7 +24,7 @@ center {
     max-width: 600px;
     height: 59vh;
     border: none; /* Sin borde para que el recorte sea invisible */
-    border-radius: 0 0 20px 20px; /* Curvo abajo, pegado al ras arriba */
+    border-radius: 2px; 
     background: url(https://da.gd/Z4fBU7) center/50vh 60vh no-repeat;
     /* Transición para que tus ajustes de JavaScript se animen fluidamente */
     transition: transform 0.4s ease, height 0.4s ease, margin 0.4s ease; 
