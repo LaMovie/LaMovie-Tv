@@ -48,7 +48,7 @@ lis.style.borderBottom = '.1px solid #4f3';
      document.body.style.background = '#08020f';
    }
        if (!isMobile) {
-  window.open(Enlace);       
+  window.location.href = Enlace;       
      } else {
         F.src = Enlace;
   var Titulo = Titulo.replace('🧋', '');
