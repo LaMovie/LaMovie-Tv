@@ -47,13 +47,9 @@ lis.style.borderBottom = '.1px solid #4f3';
        F.style.transform = "none";
      document.body.style.background = '#08020f';
    }
-       if (!isMobile) {
-  window.location.href = Enlace;       
-     } else {
-        F.src = Enlace;
+       F.src = Enlace;
   var Titulo = Titulo.replace('🧋', '');
         H.textContent = Titulo;
-      } 
     }
  })
  
